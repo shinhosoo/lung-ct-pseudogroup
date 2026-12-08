@@ -1,0 +1,98 @@
+{
+  "protocol": {
+    "max_thickness": 2.5,
+    "min_readers": 3,
+    "label_rule": "median",
+    "margin": 2,
+    "normal_order": "patient_id",
+    "seed": 0
+  },
+  "candidates": {
+    "Benign": 181,
+    "Malignant": 164,
+    "Normal": 128
+  },
+  "cases": {
+    "Benign": 19,
+    "Malignant": 19,
+    "Normal": 19
+  },
+  "patients": 57,
+  "slices": {
+    "Benign": 316,
+    "Malignant": 279,
+    "Normal": 293
+  },
+  "slices_total": 888,
+  "target_slices": {
+    "Benign": 318,
+    "Malignant": 279,
+    "Normal": 293
+  },
+  "slice_count_per_case": {
+    "Benign": [
+      12,
+      15,
+      15,
+      16,
+      20,
+      9,
+      21,
+      20,
+      18,
+      22,
+      21,
+      19,
+      13,
+      11,
+      19,
+      14,
+      18,
+      16,
+      17
+    ],
+    "Malignant": [
+      11,
+      11,
+      22,
+      16,
+      18,
+      9,
+      20,
+      9,
+      10,
+      20,
+      18,
+      16,
+      10,
+      10,
+      12,
+      19,
+      17,
+      10,
+      21
+    ],
+    "Normal": [
+      14,
+      8,
+      9,
+      17,
+      11,
+      20,
+      21,
+      8,
+      11,
+      17,
+      20,
+      20,
+      22,
+      19,
+      20,
+      19,
+      13,
+      9,
+      15
+    ]
+  },
+  "series_to_download": 57
+}

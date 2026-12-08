@@ -1,0 +1,196 @@
+{
+  "method": "sklearn StratifiedGroupKFold (outer test folds, inner validation fold)",
+  "level": "group",
+  "image_seeds": null,
+  "group_from_path_level": 0,
+  "sklearn_version": "1.9.1",
+  "assignments": "grouping_and_splits/pseudo_group_assignments.csv",
+  "seed": 0,
+  "n_folds": 5,
+  "test_folds": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "val_folds": 8,
+  "mixed_class_groups": [
+    "local_final_group_0040"
+  ],
+  "mixed_class_groups_excluded": false,
+  "images_used": 1097,
+  "whole_dataset": {
+    "images": 1097,
+    "groups": 120,
+    "class_counts": {
+      "Bengin cases": 120,
+      "Malignant cases": 561,
+      "Normal cases": 416
+    }
+  },
+  "checks": {
+    "group_disjoint": true,
+    "covers_all_images": true,
+    "test_overlap": {
+      "split1-split2": 0,
+      "split1-split3": 0,
+      "split1-split4": 0,
+      "split1-split5": 0,
+      "split2-split3": 0,
+      "split2-split4": 0,
+      "split2-split5": 0,
+      "split3-split4": 0,
+      "split3-split5": 0,
+      "split4-split5": 0
+    },
+    "level": "group"
+  },
+  "splits": {
+    "split1": {
+      "train": {
+        "images": 768,
+        "groups": 84,
+        "class_counts": {
+          "Bengin cases": 85,
+          "Malignant cases": 393,
+          "Normal cases": 290
+        }
+      },
+      "val": {
+        "images": 109,
+        "groups": 11,
+        "class_counts": {
+          "Bengin cases": 11,
+          "Malignant cases": 56,
+          "Normal cases": 42
+        }
+      },
+      "test": {
+        "images": 220,
+        "groups": 25,
+        "class_counts": {
+          "Bengin cases": 24,
+          "Malignant cases": 112,
+          "Normal cases": 84
+        }
+      }
+    },
+    "split2": {
+      "train": {
+        "images": 767,
+        "groups": 84,
+        "class_counts": {
+          "Bengin cases": 84,
+          "Malignant cases": 391,
+          "Normal cases": 292
+        }
+      },
+      "val": {
+        "images": 110,
+        "groups": 12,
+        "class_counts": {
+          "Bengin cases": 12,
+          "Malignant cases": 57,
+          "Normal cases": 41
+        }
+      },
+      "test": {
+        "images": 220,
+        "groups": 24,
+        "class_counts": {
+          "Bengin cases": 24,
+          "Malignant cases": 113,
+          "Normal cases": 83
+        }
+      }
+    },
+    "split3": {
+      "train": {
+        "images": 768,
+        "groups": 83,
+        "class_counts": {
+          "Bengin cases": 84,
+          "Malignant cases": 393,
+          "Normal cases": 291
+        }
+      },
+      "val": {
+        "images": 110,
+        "groups": 13,
+        "class_counts": {
+          "Bengin cases": 12,
+          "Malignant cases": 56,
+          "Normal cases": 42
+        }
+      },
+      "test": {
+        "images": 219,
+        "groups": 24,
+        "class_counts": {
+          "Bengin cases": 24,
+          "Malignant cases": 112,
+          "Normal cases": 83
+        }
+      }
+    },
+    "split4": {
+      "train": {
+        "images": 769,
+        "groups": 85,
+        "class_counts": {
+          "Bengin cases": 86,
+          "Malignant cases": 392,
+          "Normal cases": 291
+        }
+      },
+      "val": {
+        "images": 109,
+        "groups": 11,
+        "class_counts": {
+          "Bengin cases": 10,
+          "Malignant cases": 57,
+          "Normal cases": 42
+        }
+      },
+      "test": {
+        "images": 219,
+        "groups": 24,
+        "class_counts": {
+          "Bengin cases": 24,
+          "Malignant cases": 112,
+          "Normal cases": 83
+        }
+      }
+    },
+    "split5": {
+      "train": {
+        "images": 769,
+        "groups": 86,
+        "class_counts": {
+          "Bengin cases": 85,
+          "Malignant cases": 393,
+          "Normal cases": 291
+        }
+      },
+      "val": {
+        "images": 109,
+        "groups": 11,
+        "class_counts": {
+          "Bengin cases": 11,
+          "Malignant cases": 56,
+          "Normal cases": 42
+        }
+      },
+      "test": {
+        "images": 219,
+        "groups": 23,
+        "class_counts": {
+          "Bengin cases": 24,
+          "Malignant cases": 112,
+          "Normal cases": 83
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,4 @@
+# Extra packages for rebuilding the LIDC-IDRI cohort (scripts/rebuild_lidc_cohort.sh).
+pylidc>=0.2.3        # LIDC annotation database (ships with the package; no CT download for planning)
+pydicom>=2.4
+idc-index>=0.5       # downloads the planned series from the NCI Imaging Data Commons (public, no login)
