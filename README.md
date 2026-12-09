@@ -72,7 +72,7 @@ pip install -r requirements-lidc.txt
 bash scripts/rebuild_lidc_cohort.sh      # writes data/LIDC-IDRI-rebuilt/
 ```
 
-The selection protocol is  in `src/lidc_cohort/plan_lidc_cohort.py`, and the resulting slice list is
+The selection protocol is described in `src/lidc_cohort/plan_lidc_cohort.py` and in Appendix A.5 of the paper, and the resulting slice list is
 `grouping_and_splits/lidc_rebuilt/plan.csv`.
 
 ## Running the experiments
