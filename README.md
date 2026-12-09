@@ -13,8 +13,7 @@ IQ-OTH/NCCD and, without retraining, on an external LIDC-IDRI cohort.
 The reconstruction code is in `src/grouping` and is described step by step in [ALGORITHM.md](ALGORITHM.md).
 Slices are compared by the same-position patch similarity of DINOv2 ViT-S/14 features from the ninth
 transformer block (index 8), together with a spatial-continuity score. Strict seed groups are formed from
-mutual top-3 relations, singletons are attached through adaptive candidate relations, and groups are merged
-conservatively up to a maximum group size.
+mutual top-3 relations, remaining singletons are attached to seed groups under stringent criteria, and groups are then merged conservatively on the basis of strict, adaptive and singleton-rescue relations up to a maximum group size.
 
 The classifier is in `src/classification`. Target images are harmonized without labels by background
 completion, histogram matching to the gray-level distribution of the source cohort and per-dimension
@@ -73,7 +72,7 @@ pip install -r requirements-lidc.txt
 bash scripts/rebuild_lidc_cohort.sh      # writes data/LIDC-IDRI-rebuilt/
 ```
 
-The selection protocol is described in `src/lidc_cohort/plan_lidc_cohort.py`, and the resulting slice list is
+The selection protocol is  in `src/lidc_cohort/plan_lidc_cohort.py`, and the resulting slice list is
 `grouping_and_splits/lidc_rebuilt/plan.csv`.
 
 ## Running the experiments
