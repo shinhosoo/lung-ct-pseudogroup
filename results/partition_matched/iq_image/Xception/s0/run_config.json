@@ -1,0 +1,25 @@
+{
+  "model": "Xception",
+  "split_dir": "outputs/partition_matched/splits/iq_image_matched/split1",
+  "image_root": "data/The IQ-OTHNCCD lung cancer dataset",
+  "output_dir": "outputs/partition_matched/baselines/iq_image/Xception/s0",
+  "weights": "imagenet",
+  "image_size": "224",
+  "lr": "0.0001",
+  "batch_size": "16",
+  "epochs": "30",
+  "patience": "8",
+  "dropout": "0.1",
+  "hidden": "256",
+  "head": "mlp",
+  "trainable": "all",
+  "seed": "0",
+  "best_epoch": 30,
+  "epochs_run": 30,
+  "split_audit": {
+    "group_disjoint": false,
+    "note": "Subsets share 96 pseudo-groups and 0 images"
+  },
+  "seconds": 106.7,
+  "tensorflow": "2.21.0"
+}

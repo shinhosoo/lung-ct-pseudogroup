@@ -177,14 +177,22 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--group-from-path-level", type=int, default=0,
                         help="Use the first K folders of the relative path as the group (LIDC case: 2).")
     parser.add_argument("--exclude-mixed", action="store_true",
-                        help="Drop pseudo-groups that contain more than one class (as in splits_released).")
+                        help="Drop pseudo-groups that contain more than one class (as in splits_released). "
+                             "With --level image, the images of these groups are dropped before the split.")
     args = parser.parse_args(argv)
 
     import sklearn
 
     rows = read_assignments(args.assignments, args.group_from_path_level)
     if args.level == "image":
-        splits, mixed, n_used = make_image_level_splits(rows, args.image_seeds), [], len(rows)
+        mixed = []
+        if args.exclude_mixed:                       # same image set as the group-disjoint splits_released
+            classes = {}
+            for r in rows:
+                classes.setdefault(r["pseudo_group_id"], set()).add(r["label_index"])
+            mixed = sorted(g for g, c in classes.items() if len(c) > 1)
+            rows = [r for r in rows if r["pseudo_group_id"] not in set(mixed)]
+        splits, n_used = make_image_level_splits(rows, args.image_seeds), len(rows)
         report = check(splits, n_used, "image")
         if not report["covers_all_images"]:
             raise RuntimeError(f"Split checks failed: {report}")

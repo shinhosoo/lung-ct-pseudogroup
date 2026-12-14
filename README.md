@@ -1,4 +1,4 @@
-# Group-Disjoint Evaluation and Cohort Harmonization for 2D Lung CT Classification without Case Identifiers
+# When High Accuracy Fails to Transfer: Group-Disjoint Evaluation and Acquisition Bias in Lung CT Classification
 
 Public 2D lung CT collections are often released as individual slices without patient or case identifiers.
 Related slices can then fall on both sides of a train/test split, and a classifier can exploit acquisition
@@ -29,7 +29,8 @@ prediction of its pseudo-group.
 ```
 grouping_and_splits/
   pseudo_group_assignments.csv     fixed pseudo-group assignment of IQ-OTH/NCCD (1,097 images, 120 groups)
-  splits_released/                 7:1:2 group-disjoint splits (partition analysis)
+  splits_released/                 7:1:2 group-disjoint splits (partition analysis, 1,087 images without
+                                   the ten images of the mixed-class pseudo-group)
   splits_sgkf5/                    five-fold group-disjoint partition (classification)
   manifests/                       image lists of IQ-OTH/NCCD and of the LIDC-IDRI cohort (888 slices)
   lidc_rebuilt/plan.csv            LIDC-IDRI slices with patient, series UID, slice position and ratings
@@ -86,7 +87,12 @@ bash scripts/run_classification.sh           # tokens, proposed model, ablation,
                                              # CNN baselines on the five folds
 bash scripts/run_comparisons.sh              # MIL baselines, image-level partition, ViT-B/14
 bash scripts/run_external_analysis.sh        # analyses of the external ranking inversion (appendix)
+bash scripts/run_partition_matched.sh        # 7:1:2 comparison with the image-level split drawn from the
+                                             # same 1,087 images, CNN baselines with three seeds
 ```
+
+[RESULTS.md](RESULTS.md) maps every table of the article to its result files, run configuration and partition,
+and states for which runs trained weights are stored.
 
 Classification results are written to `outputs/classification/<run>/split{1..5}.json` (test and external
 probabilities of every seed). They are summarized with
@@ -97,8 +103,8 @@ python scripts/summarize_classification.py --ext lidc --ref outputs/classificati
 ```
 
 The summary reports internal Macro-F1 (per-seed mean and pooled), class-wise recall, external Macro-F1 (mean over
-trained instances and seed/fold ensemble), the two-level external analysis (Normal-vs-lesion and
-Benign-vs-Malignant AUC) and paired cluster-bootstrap differences.
+trained instances and seed/fold ensemble), the two-level external analysis (Normal-vs-nodule-case and
+Benign-vs-Malignant AUC, computed with case labels) and paired cluster-bootstrap differences.
 
 A single run of the proposed model on one fold looks like this.
 

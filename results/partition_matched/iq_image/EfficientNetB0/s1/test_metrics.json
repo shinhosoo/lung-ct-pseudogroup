@@ -1,0 +1,30 @@
+{
+  "accuracy": 0.9770642201834863,
+  "macro_f1": 0.9543140582169429,
+  "weighted_f1": 0.9772378626882973,
+  "macro_precision": 0.9501028806584362,
+  "macro_recall": 0.9588193708024036,
+  "class_order": [
+    "Benign",
+    "Malignant",
+    "Normal"
+  ],
+  "confusion_matrix": [
+    [
+      21,
+      0,
+      2
+    ],
+    [
+      0,
+      113,
+      0
+    ],
+    [
+      3,
+      0,
+      79
+    ]
+  ],
+  "images": 218
+}

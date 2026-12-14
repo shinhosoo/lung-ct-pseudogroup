@@ -9,8 +9,9 @@ Protocol (every step is an option, defaults below):
   4. Slices: consecutive range from the first to the last slice contoured by any reader, extended by
      2 slices on each side and clipped to the scan. Nodules whose extended range overlaps another
      nodule are excluded                                                                --margin
-  5. Cases: at most one nodule per patient. 19 cases per class following a prespecified profile of
-     slices per case. Targets are processed in descending order, and for each target the unused
+  5. Cases: at most one nodule per patient. 19 cases per class following a fixed profile of slices per
+     case. The profile reproduces the per-case slice counts of the LIDC-IDRI cohort of an earlier version of
+     the study (890 slices, 57 cases), whose selection was not documented. Targets are processed in descending order, and for each target the unused
      candidate with the closest slice count is taken (ties: ascending patient identifier).
   6. Normal: scans without any reader-annotated nodule >= 3 mm. The first 19 scans in patient-identifier
      order (--normal-order random for a seeded random choice). A block of consecutive slices centered on
@@ -36,7 +37,7 @@ from pathlib import Path
 
 import numpy as np
 
-TARGET_PROFILE = {  # prespecified slices per case (cases 1..19)
+TARGET_PROFILE = {  # slices per case (cases 1..19), taken from the earlier cohort
     "Benign": [12, 15, 15, 16, 20, 9, 21, 20, 18, 22, 21, 19, 13, 11, 20, 14, 18, 16, 18],
     "Malignant": [11, 11, 22, 16, 18, 9, 20, 9, 10, 20, 18, 16, 10, 10, 12, 19, 17, 10, 21],
     "Normal": [14, 8, 9, 17, 11, 20, 21, 8, 11, 17, 20, 20, 22, 19, 20, 19, 13, 9, 15],

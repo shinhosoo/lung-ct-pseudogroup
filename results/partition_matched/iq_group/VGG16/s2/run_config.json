@@ -1,0 +1,57 @@
+{
+  "model": "VGG16",
+  "split_dir": "grouping_and_splits/splits_released/split1",
+  "image_root": "data/The IQ-OTHNCCD lung cancer dataset",
+  "output_dir": "outputs/partition_matched/baselines/iq_group/VGG16/s2",
+  "weights": "imagenet",
+  "image_size": "224",
+  "lr": "0.0001",
+  "batch_size": "16",
+  "epochs": "30",
+  "patience": "8",
+  "dropout": "0.1",
+  "hidden": "256",
+  "head": "mlp",
+  "trainable": "all",
+  "seed": "2",
+  "best_epoch": 5,
+  "epochs_run": 13,
+  "split_audit": {
+    "performed": true,
+    "scope": "train/val/test",
+    "subsets": {
+      "train": {
+        "images": 761,
+        "groups": 63,
+        "label_counts": {
+          "0": 82,
+          "1": 393,
+          "2": 286
+        }
+      },
+      "val": {
+        "images": 109,
+        "groups": 23,
+        "label_counts": {
+          "0": 12,
+          "1": 56,
+          "2": 41
+        }
+      },
+      "test": {
+        "images": 217,
+        "groups": 33,
+        "label_counts": {
+          "0": 23,
+          "1": 112,
+          "2": 82
+        }
+      }
+    },
+    "shared_groups": [],
+    "shared_images": [],
+    "group_disjoint": true
+  },
+  "seconds": 51.4,
+  "tensorflow": "2.21.0"
+}

@@ -71,8 +71,14 @@ ap.add_argument("--ft-blocks", type=int, default=1)
 ap.add_argument("--ft-lr", type=float, default=1e-5)
 ap.add_argument("--torch-home", type=Path, default=Path("data/weights/torch"))
 ap.add_argument("--output", required=True, type=Path)
+ap.add_argument("--save-ckpt", type=Path, default=None,
+                help="folder for the averaged weights of every seed (<split>_s<seed>.pt)")
+ap.add_argument("--eval-ckpt", type=Path, default=None,
+                help="folder with weights saved by --save-ckpt. Training is skipped and the saved weights are evaluated")
 ap.add_argument("--device", default="cuda" if torch.cuda.is_available() else "cpu")
 args = ap.parse_args()
+CONFIG = {k: ([str(x) for x in v] if isinstance(v, list) else str(v) if isinstance(v, Path) else v)
+          for k, v in vars(args).items()}
 dev = torch.device(args.device)
 
 
@@ -84,13 +90,14 @@ def load(path):
 X0, ids0 = load(args.tokens)
 POS = {k: i for i, k in enumerate(ids0)}
 D_IN = X0.shape[-1]
-EXT = {}
+EXT, EXT_IDS = {}, {}
 for spec in args.lidc:
     name, tok, man = spec.split("=")
     XL, lid = load(tok)
     m = pd.read_csv(man).set_index("image_id")
     y = np.array([LAB[m.label[i]] for i in lid])
     g = pd.factorize(pd.Series(["/".join(m.image_path[i].split("/")[:2]) for i in lid]))[0] + 10 ** 6
+    EXT_IDS[name] = list(lid)
     EXT[name] = (XL, y, g)
 
 hub = args.torch_home / "hub"
@@ -287,7 +294,7 @@ for seed in range(args.seed_offset, args.seed_offset + args.seeds):
         anchor = [(q, q.detach().clone()) for q in enc_params]
     sched = torch.optim.lr_scheduler.CosineAnnealingLR(opt, args.epochs)
     state, nsw = None, 0
-    for ep in range(args.epochs):
+    for ep in range(0 if args.eval_ckpt is not None else args.epochs):
         model.train()
         for b in batches(TR[0], TR[1], rng):
             ids, g, (z, lb) = run(model, b, X0, args.tokdrop, rng)
@@ -318,16 +325,24 @@ for seed in range(args.seed_offset, args.seed_offset + args.seeds):
             cur = {k: v.detach().clone().float() for k, v in model.state_dict().items()}
             nsw += 1
             state = cur if state is None else {k: state[k] + (cur[k] - state[k]) / nsw for k in state}
+    if args.eval_ckpt is not None:
+        state = torch.load(args.eval_ckpt / f"{args.split_dir.name}_s{seed}.pt", map_location="cpu")["state_dict"]
     model.load_state_dict(state)
+    if args.save_ckpt is not None:
+        args.save_ckpt.mkdir(parents=True, exist_ok=True)
+        torch.save({"state_dict": state, "config": CONFIG, "split": args.split_dir.name, "seed": seed},
+                   args.save_ckpt / f"{args.split_dir.name}_s{seed}.pt")
     Ti, Tb = predict(model, TE[0], TE[1], X0)
     r = {"split": args.split_dir.name, "seed": seed, "prob_img": Ti.tolist(), "prob_bag": Tb.tolist(),
-         "y": TE[2].tolist(), "groups": TE[1].tolist(), "ext": {}}
+         "y": TE[2].tolist(), "groups": TE[1].tolist(), "ext": {},
+         "test_image_ids": [ids0[i] for i in TE[0]], "config": CONFIG}
     msg = f"{args.split_dir.name} s{seed} img {mf1(TE[2], Ti):.3f} img+gmean {mf1(TE[2], .5 * Ti + .5 * gmean(Ti, TE[1])):.3f} bag {mf1(TE[2], Tb):.3f}"
     src = token_stats(model, TR[0], X0) if args.lidc_align != "none" else None
     for name, (XL, y, g) in EXT.items():
         al = (token_stats(model, np.arange(len(y)), XL), src) if src is not None else None
         Li, Lb = predict(model, np.arange(len(y)), g, XL, align=al)
-        r["ext"][name] = {"prob_img": Li.tolist(), "prob_bag": Lb.tolist(), "y": y.tolist(), "groups": g.tolist()}
+        r["ext"][name] = {"prob_img": Li.tolist(), "prob_bag": Lb.tolist(), "y": y.tolist(), "groups": g.tolist(),
+                          "image_ids": EXT_IDS[name]}
         msg += f" | {name} img {mf1(y, Li):.3f} img+gmean {mf1(y, .5 * Li + .5 * gmean(Li, g)):.3f} bag {mf1(y, Lb):.3f}"
     print(msg, flush=True)
     res.append(r)

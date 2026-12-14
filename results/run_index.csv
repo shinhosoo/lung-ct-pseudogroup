@@ -1,0 +1,110 @@
+ext,n_records,partition,run,seeds,splits,ext_bag_ens,ext_bag_inst,ext_img_ens,ext_img_inst,ext_labels_ok,int_bag_ens,int_bag_inst,int_bag_pooled,int_img_ens,int_img_inst,int_img_pooled
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/align_none/abmil_group,0 1 2,split1 split2 split3 split4 split5,0.2956,0.3081,0.2956,0.3081,True,0.7010,0.7148,0.7230,0.7010,0.7148,0.7230
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/align_none/clam_group,0 1 2,split1 split2 split3 split4 split5,0.3248,0.3137,0.3248,0.3137,True,0.7330,0.7186,0.7247,0.7330,0.7186,0.7247
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/align_none/dsmil_patch,0 1 2,split1 split2 split3 split4 split5,0.3896,0.3246,0.3519,0.3175,True,0.6597,0.6631,0.6686,0.6815,0.6731,0.6748
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/align_none/proposed,0 1 2,split1 split2 split3 split4 split5,0.3561,0.3498,0.3413,0.3373,True,0.7611,0.7415,0.7409,0.6910,0.6887,0.6890
+rebuilt rebuilt_hmc,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v10/reroute,0 1 2,split1 split2 split3 split4 split5,0.2441,0.2626,0.2433,0.2664,True,0.6959,0.7255,0.7247,0.7038,0.6910,0.6920
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v11/cw1,0 1 2,split1 split2 split3 split4 split5,0.2633,0.2958,0.2820,0.2872,True,0.7188,0.7177,0.7163,0.6898,0.6829,0.6835
+rebuilt,9,grouping_and_splits/splits_image5,outputs/hiermil_v12/staypos,0 1 2,split1 split2 split3,0.1768,0.1779,0.1782,0.1772,True,0.5625,0.5719,0.5719,0.5729,0.5624,0.5622
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v13/hier,0 1 2,split1 split2 split3 split4 split5,0.3294,0.3382,0.3417,0.3236,True,0.5353,0.5497,0.5542,0.6201,0.6277,0.6317
+rebuilt,3,grouping_and_splits/splits_image5,outputs/hiermil_v14/hier_ev,0 1 2,split1,0.3238,0.3256,0.3212,0.3116,True,0.4419,0.5009,0.5009,0.6520,0.6521,0.6521
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v15/cls,0 1 2,split1 split2 split3 split4 split5,0.2807,0.3024,0.2803,0.2888,True,0.7112,0.6776,0.6887,0.6891,0.6814,0.6848
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v15/pd08,0 1 2,split1 split2 split3 split4 split5,0.2631,0.3026,0.2906,0.2938,True,0.7556,0.7351,0.7342,0.6875,0.6883,0.6894
+rebuilt,9,grouping_and_splits/splits_image5,outputs/hiermil_v16/clsF,0 1 2,split1 split2 split3,0.2239,0.2444,0.2472,0.2510,True,0.6749,0.6802,0.6801,0.6791,0.6677,0.6685
+orig rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v3/vitb14/cls_none,0 1 2,split1 split2 split3 split4 split5,0.2043,0.2098,0.2043,0.2098,True,0.6675,0.6685,0.6705,0.6675,0.6685,0.6705
+orig rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v3/vitb14/current,0 1 2,split1 split2 split3 split4 split5,0.2674,0.2694,0.2194,0.2355,True,0.6571,0.6595,0.6603,0.6435,0.6474,0.6504
+orig rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v3/vitb14/final,0 1 2,split1 split2 split3 split4 split5,0.2063,0.2301,0.2160,0.2322,True,0.6468,0.6526,0.6561,0.6475,0.6436,0.6481
+orig rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v3/vitb14/final_aug,0 1 2,split1 split2 split3 split4 split5,0.2347,0.2356,0.2207,0.2407,True,0.6516,0.6422,0.6498,0.6491,0.6369,0.6445
+orig rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v3/vits14/cls_none,0 1 2,split1 split2 split3 split4 split5,0.2378,0.2367,0.2378,0.2367,True,0.6584,0.6614,0.6628,0.6584,0.6614,0.6628
+orig rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v3/vits14/current,0 1 2,split1 split2 split3 split4 split5,0.2889,0.3144,0.2393,0.2349,True,0.6959,0.6816,0.6867,0.7010,0.6923,0.6931
+orig rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v3/vits14/final,0 1 2,split1 split2 split3 split4 split5,0.2721,0.2665,0.2544,0.2633,True,0.7249,0.7175,0.7269,0.6999,0.6929,0.6964
+orig rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v3/vits14/final_aug,0 1 2,split1 split2 split3 split4 split5,0.2593,0.2743,0.2635,0.2658,True,0.7089,0.7226,0.7197,0.6885,0.6952,0.6979
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v3/vits14_noharm/current,0 1 2,split1 split2 split3 split4 split5,0.2631,0.2471,0.2039,0.2051,True,0.6959,0.6816,0.6867,0.6962,0.6891,0.6903
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v3/vits14_noharm/final,0 1 2,split1 split2 split3 split4 split5,0.2040,0.2297,0.2228,0.2305,True,0.7249,0.7175,0.7269,0.7004,0.6934,0.6970
+orig rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v5/vits14/ft0,0 1 2,split1 split2 split3 split4 split5,0.2398,0.2592,0.2549,0.2611,True,0.7249,0.7175,0.7269,0.6999,0.6929,0.6964
+orig rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v5/vits14/ft1,0 1 2,split1 split2 split3 split4 split5,0.2207,0.2871,0.2609,0.2720,True,0.7130,0.7120,0.7117,0.6876,0.6825,0.6856
+orig rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v5/vits14/ft1_l2sp,0 1 2,split1 split2 split3 split4 split5,0.2207,0.2865,0.2600,0.2719,True,0.7130,0.7120,0.7117,0.6876,0.6821,0.6852
+orig rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v5/vits14/ft1_lr5,0 1 2,split1 split2 split3 split4 split5,0.2631,0.3034,0.2895,0.2923,True,0.7611,0.7415,0.7409,0.6910,0.6887,0.6890
+orig rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v5/vits14/ft2,0 1 2,split1 split2 split3 split4 split5,0.2838,0.2886,0.2742,0.2815,True,0.7392,0.7268,0.7310,0.6946,0.6911,0.6911
+orig rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v5_seeds/vits14/ft0,3 4 5,split1 split2 split3 split4 split5,0.2591,0.2750,0.2692,0.2706,True,0.6791,0.6968,0.6994,0.6840,0.6866,0.6882
+orig rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v5_seeds/vits14/ft1_lr10,3 4 5,split1 split2 split3 split4 split5,0.3593,0.3337,0.3349,0.3285,True,0.7007,0.7167,0.7160,0.6858,0.6860,0.6885
+orig rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v5_seeds/vits14/ft1_lr5,3 4 5,split1 split2 split3 split4 split5,0.2908,0.2991,0.2964,0.2937,True,0.7566,0.7518,0.7500,0.6976,0.6982,0.6994
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v6/both,0 1 2,split1 split2 split3 split4 split5,0.2946,0.3036,0.2936,0.2963,True,0.6786,0.6801,0.6862,0.6913,0.6799,0.6825
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v6/dsmil,0 1 2,split1 split2 split3 split4 split5,0.3223,0.3127,0.3258,0.3100,True,0.6487,0.6620,0.6636,0.6801,0.6675,0.6688
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v6/dsmil_nowit,0 1 2,split1 split2 split3 split4 split5,0.3223,0.3164,0.3443,0.3172,True,0.6684,0.6639,0.6653,0.6703,0.6599,0.6622
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v6/ref,0 1 2,split1 split2 split3 split4 split5,0.2631,0.3034,0.2895,0.2923,True,0.7611,0.7415,0.7409,0.6910,0.6887,0.6890
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v7/aug_std,0 1 2,split1 split2 split3 split4 split5,0.2823,0.2905,0.2752,0.2849,True,0.7118,0.7481,0.7469,0.6942,0.6858,0.6880
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v7/aug_strong,0 1 2,split1 split2 split3 split4 split5,0.2716,0.2849,0.2684,0.2869,True,0.6517,0.6647,0.6648,0.6663,0.6660,0.6677
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v8/a025,0 1 2,split1 split2 split3 split4 split5,0.2720,0.2919,0.2913,0.2891,True,0.7578,0.6960,0.6997,0.6956,0.6841,0.6860
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v8/a025_rc,0 1 2,split1 split2 split3 split4 split5,0.2720,0.2891,0.2861,0.2856,True,0.7578,0.6960,0.6997,0.6956,0.6841,0.6860
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v8/a050,0 1 2,split1 split2 split3 split4 split5,0.2734,0.2698,0.2648,0.2715,True,0.7477,0.7628,0.7624,0.7135,0.7074,0.7075
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v8/a050_rc,0 1 2,split1 split2 split3 split4 split5,0.2765,0.2606,0.2520,0.2649,True,0.7477,0.7628,0.7624,0.7135,0.7074,0.7075
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v8/a075,0 1 2,split1 split2 split3 split4 split5,0.2823,0.2712,0.2585,0.2724,True,0.7381,0.7422,0.7381,0.6998,0.6948,0.6939
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v8/a075_rc,0 1 2,split1 split2 split3 split4 split5,0.2193,0.2621,0.2486,0.2632,True,0.7381,0.7422,0.7381,0.6998,0.6948,0.6939
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v8/a090,0 1 2,split1 split2 split3 split4 split5,0.2823,0.2915,0.2770,0.2835,True,0.7445,0.7411,0.7409,0.6932,0.6941,0.6933
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v8/a090_rc,0 1 2,split1 split2 split3 split4 split5,0.2701,0.2817,0.2658,0.2746,True,0.7445,0.7411,0.7409,0.6932,0.6941,0.6933
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v8/a100,0 1 2,split1 split2 split3 split4 split5,0.2631,0.3034,0.2895,0.2923,True,0.7611,0.7415,0.7409,0.6910,0.6887,0.6890
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v8/a100_rc,0 1 2,split1 split2 split3 split4 split5,0.2701,0.2962,0.2754,0.2860,True,0.7611,0.7415,0.7409,0.6910,0.6887,0.6890
+rebuilt rebuilt_bg rebuilt_hmc,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v9/ls_rebuilt/hiermil_v9_ref_uniform,0 1 2,split1 split2 split3 split4 split5,0.2846,0.2697,0.2693,0.2697,True,0.7611,0.7415,0.7409,0.6910,0.6887,0.6890
+rebuilt rebuilt_bg rebuilt_hmc,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v9/ls_rebuilt_bg/hiermil_v9_ref_uniform,0 1 2,split1 split2 split3 split4 split5,0.2775,0.2675,0.2630,0.2695,True,0.7611,0.7415,0.7409,0.6910,0.6887,0.6890
+rebuilt rebuilt_bg rebuilt_hmc,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v9/ls_rebuilt_hmc/hiermil_v9_ref_uniform,0 1 2,split1 split2 split3 split4 split5,0.2846,0.2754,0.2661,0.2691,True,0.7611,0.7415,0.7409,0.6910,0.6887,0.6890
+rebuilt rebuilt_bg rebuilt_hmc,15,grouping_and_splits/splits_sgkf5,outputs/hiermil_v9/ref,0 1 2,split1 split2 split3 split4 split5,0.2735,0.2657,0.2535,0.2614,True,0.7611,0.7415,0.7409,0.6910,0.6887,0.6890
+rebuilt,15,grouping_and_splits/splits_image5,outputs/image_split/cls_none,0 1 2,split1 split2 split3 split4 split5,0.2386,0.2415,0.2386,0.2415,True,0.7542,0.7547,0.7563,0.7542,0.7547,0.7563
+rebuilt,15,grouping_and_splits/splits_image5,outputs/image_split/frozen,0 1 2,split1 split2 split3 split4 split5,0.2588,0.2561,0.2463,0.2559,True,0.8370,0.8262,0.8273,0.8003,0.7851,0.7857
+rebuilt,15,grouping_and_splits/splits_image5,outputs/image_split/proposed,0 1 2,split1 split2 split3 split4 split5,0.2875,0.3066,0.2891,0.2936,True,0.9375,0.9356,0.9354,0.9068,0.9056,0.9050
+orig rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/labelshift/hiermil_v5_vits14_ft1_lr5_em,0 1 2,split1 split2 split3 split4 split5,0.3012,0.2946,0.3033,0.2963,True,0.7611,0.7415,0.7409,0.6910,0.6887,0.6890
+orig rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/labelshift/hiermil_v5_vits14_ft1_lr5_uniform,0 1 2,split1 split2 split3 split4 split5,0.3250,0.3156,0.3164,0.3171,True,0.7611,0.7415,0.7409,0.6910,0.6887,0.6890
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/labelshift/mil_baselines_abmil_group_em,0 1 2,split1 split2 split3 split4 split5,0.1866,0.2519,0.1866,0.2519,True,0.7010,0.7148,0.7230,0.7010,0.7148,0.7230
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/labelshift/mil_baselines_abmil_group_uniform,0 1 2,split1 split2 split3 split4 split5,0.3497,0.3077,0.3497,0.3077,True,0.7010,0.7148,0.7230,0.7010,0.7148,0.7230
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/labelshift/mil_baselines_abmil_patch_em,0 1 2,split1 split2 split3 split4 split5,0.1751,0.2464,0.1783,0.2437,True,0.6994,0.6998,0.6985,0.6889,0.6817,0.6831
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/labelshift/mil_baselines_abmil_patch_uniform,0 1 2,split1 split2 split3 split4 split5,0.3045,0.3011,0.2790,0.2945,True,0.6994,0.6998,0.6985,0.6889,0.6817,0.6831
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/labelshift/mil_baselines_clam_group_em,0 1 2,split1 split2 split3 split4 split5,0.1959,0.2562,0.1959,0.2562,True,0.7330,0.7186,0.7247,0.7330,0.7186,0.7247
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/labelshift/mil_baselines_clam_group_uniform,0 1 2,split1 split2 split3 split4 split5,0.3511,0.3064,0.3511,0.3064,True,0.7330,0.7186,0.7247,0.7330,0.7186,0.7247
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/labelshift/mil_baselines_clam_patch_em,0 1 2,split1 split2 split3 split4 split5,0.2387,0.2383,0.2577,0.2352,True,0.6666,0.6980,0.7002,0.6800,0.6799,0.6834
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/labelshift/mil_baselines_clam_patch_uniform,0 1 2,split1 split2 split3 split4 split5,0.3179,0.2971,0.2876,0.2918,True,0.6666,0.6980,0.7002,0.6800,0.6799,0.6834
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/labelshift/mil_baselines_dsmil_group_em,0 1 2,split1 split2 split3 split4 split5,0.3798,0.3350,0.3798,0.3350,True,0.6910,0.6996,0.7000,0.6910,0.6996,0.7000
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/labelshift/mil_baselines_dsmil_group_uniform,0 1 2,split1 split2 split3 split4 split5,0.3352,0.3215,0.3352,0.3215,True,0.6910,0.6996,0.7000,0.6910,0.6996,0.7000
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/labelshift/mil_baselines_dsmil_patch_em,0 1 2,split1 split2 split3 split4 split5,0.3551,0.3350,0.3603,0.3316,True,0.6597,0.6631,0.6686,0.6815,0.6731,0.6748
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/labelshift/mil_baselines_dsmil_patch_uniform,0 1 2,split1 split2 split3 split4 split5,0.3589,0.3508,0.3593,0.3443,True,0.6597,0.6631,0.6686,0.6815,0.6731,0.6748
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/labelshift/mil_baselines_transmil_group_em,0 1 2,split1 split2 split3 split4 split5,0.1750,0.1976,0.1750,0.1976,True,0.7205,0.6946,0.6945,0.7205,0.6946,0.6945
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/labelshift/mil_baselines_transmil_group_uniform,0 1 2,split1 split2 split3 split4 split5,0.2270,0.2501,0.2270,0.2501,True,0.7205,0.6946,0.6945,0.7205,0.6946,0.6945
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/labelshift/mil_baselines_transmil_patch_em,0 1 2,split1 split2 split3 split4 split5,0.2130,0.2545,0.2178,0.2606,True,0.6345,0.6438,0.6521,0.6261,0.6350,0.6407
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/labelshift/mil_baselines_transmil_patch_uniform,0 1 2,split1 split2 split3 split4 split5,0.3184,0.3211,0.2973,0.3064,True,0.6345,0.6438,0.6521,0.6261,0.6350,0.6407
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/labelshift/protocol888_v3b_final_em,0 1 2,split1 split2 split3 split4 split5,0.2580,0.2726,0.2742,0.2723,True,0.7249,0.7175,0.7269,0.6999,0.6929,0.6964
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/labelshift/protocol888_v3b_final_uniform,0 1 2,split1 split2 split3 split4 split5,0.2726,0.3017,0.2942,0.2966,True,0.7249,0.7175,0.7269,0.6999,0.6929,0.6964
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/mil_baselines/abmil_group,0 1 2,split1 split2 split3 split4 split5,0.2594,0.2747,0.2594,0.2747,True,0.7010,0.7148,0.7230,0.7010,0.7148,0.7230
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/mil_baselines/abmil_patch,0 1 2,split1 split2 split3 split4 split5,0.2091,0.2226,0.2273,0.2310,True,0.6994,0.6998,0.6985,0.6889,0.6817,0.6831
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/mil_baselines/clam_group,0 1 2,split1 split2 split3 split4 split5,0.3005,0.2844,0.3005,0.2844,True,0.7330,0.7186,0.7247,0.7330,0.7186,0.7247
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/mil_baselines/clam_patch,0 1 2,split1 split2 split3 split4 split5,0.1722,0.1928,0.2081,0.2060,True,0.6666,0.6980,0.7002,0.6800,0.6799,0.6834
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/mil_baselines/dsmil_group,0 1 2,split1 split2 split3 split4 split5,0.2334,0.2349,0.2334,0.2349,True,0.6910,0.6996,0.7000,0.6910,0.6996,0.7000
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/mil_baselines/dsmil_patch,0 1 2,split1 split2 split3 split4 split5,0.2834,0.3126,0.3031,0.3044,True,0.6597,0.6631,0.6686,0.6815,0.6731,0.6748
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/mil_baselines/transmil_group,0 1 2,split1 split2 split3 split4 split5,0.1657,0.2185,0.1657,0.2185,True,0.7205,0.6946,0.6945,0.7205,0.6946,0.6945
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/mil_baselines/transmil_patch,0 1 2,split1 split2 split3 split4 split5,0.2314,0.2511,0.2413,0.2649,True,0.6345,0.6438,0.6521,0.6261,0.6350,0.6407
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/mil_baselines_ft/clam_group_ft,0 1 2,split1 split2 split3 split4 split5,0.2767,0.2946,0.2767,0.2946,True,0.6761,0.7011,0.7105,0.6761,0.7011,0.7105
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/mil_baselines_ft/dsmil_patch_ft,0 1 2,split1 split2 split3 split4 split5,0.3758,0.3285,0.3615,0.3227,True,0.6510,0.6570,0.6657,0.6612,0.6549,0.6598
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888/h_attn_img,0 1 2,split1 split2 split3 split4 split5,0.2511,0.2534,0.2511,0.2534,True,0.7017,0.6839,0.6861,0.7017,0.6839,0.6861
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888/h_minus_group,0 1 2,split1 split2 split3 split4 split5,0.2444,0.2501,0.2444,0.2501,True,0.6944,0.6775,0.6792,0.6944,0.6775,0.6792
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888/h_minus_pdrop,0 1 2,split1 split2 split3 split4 split5,0.2348,0.2510,0.2392,0.2604,True,0.7059,0.6989,0.7015,0.6980,0.6947,0.6961
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888/h_minus_shared,0 1 2,split1 split2 split3 split4 split5,0.3553,0.3287,0.2138,0.2110,True,0.6812,0.6476,0.6546,0.6316,0.6470,0.6520
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888/h_minus_witness,0 1 2,split1 split2 split3 split4 split5,0.2689,0.2754,0.2639,0.2725,True,0.7051,0.7144,0.7221,0.6809,0.6845,0.6879
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888/h_pos,0 1 2,split1 split2 split3 split4 split5,0.2597,0.2729,0.2557,0.2664,True,0.7249,0.7175,0.7269,0.6999,0.6929,0.6964
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888/h_rho03_pos,0 1 2,split1 split2 split3 split4 split5,0.2721,0.2622,0.2556,0.2646,True,0.7610,0.7184,0.7247,0.6988,0.6983,0.7012
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888/n_attn_img,0 1 2,split1 split2 split3 split4 split5,0.2103,0.2199,0.2103,0.2199,True,0.7017,0.6843,0.6865,0.7017,0.6843,0.6865
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888/n_cls,0 1 2,split1 split2 split3 split4 split5,0.1904,0.2185,0.1904,0.2185,True,0.6600,0.6616,0.6633,0.6600,0.6616,0.6633
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888/n_earlier,0 1 2,split1 split2 split3 split4 split5,0.2631,0.2471,0.2039,0.2051,True,0.6959,0.6816,0.6867,0.6962,0.6891,0.6903
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888/n_frozen,0 1 2,split1 split2 split3 split4 split5,0.2040,0.2297,0.2228,0.2305,True,0.7249,0.7175,0.7269,0.7004,0.6934,0.6970
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888/n_proposed,0 1 2,split1 split2 split3 split4 split5,0.2375,0.2353,0.2254,0.2344,True,0.7662,0.7355,0.7359,0.6850,0.6900,0.6904
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888_v3b/cls_none,0 1 2,split1 split2 split3 split4 split5,0.2365,0.2379,0.2365,0.2379,True,0.6584,0.6614,0.6628,0.6584,0.6614,0.6628
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888_v3b/current,0 1 2,split1 split2 split3 split4 split5,0.2961,0.3047,0.2406,0.2365,True,0.6959,0.6816,0.6867,0.7010,0.6923,0.6931
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888_v3b/final,0 1 2,split1 split2 split3 split4 split5,0.2398,0.2592,0.2549,0.2612,True,0.7249,0.7175,0.7269,0.6999,0.6929,0.6964
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888_v3b/final_aug,0 1 2,split1 split2 split3 split4 split5,0.2708,0.2766,0.2622,0.2666,True,0.7089,0.7226,0.7197,0.6885,0.6952,0.6979
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888_v3b/h_attn_img,0 1 2,split1 split2 split3 split4 split5,0.2425,0.2481,0.2425,0.2481,True,0.7017,0.6839,0.6861,0.7017,0.6839,0.6861
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888_v3b/h_minus_group,0 1 2,split1 split2 split3 split4 split5,0.2418,0.2494,0.2418,0.2494,True,0.6944,0.6775,0.6792,0.6944,0.6775,0.6792
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888_v3b/h_minus_pdrop,0 1 2,split1 split2 split3 split4 split5,0.2462,0.2484,0.2346,0.2556,True,0.7059,0.6989,0.7015,0.6980,0.6947,0.6961
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888_v3b/h_minus_shared,0 1 2,split1 split2 split3 split4 split5,0.3259,0.3187,0.2130,0.2084,True,0.6812,0.6476,0.6546,0.6316,0.6470,0.6520
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888_v3b/h_minus_witness,0 1 2,split1 split2 split3 split4 split5,0.2689,0.2636,0.2578,0.2700,True,0.7051,0.7144,0.7221,0.6809,0.6845,0.6879
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888_v3b/h_pos,0 1 2,split1 split2 split3 split4 split5,0.2688,0.2599,0.2523,0.2629,True,0.7249,0.7175,0.7269,0.6999,0.6929,0.6964
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888_v3b/h_rho03_pos,0 1 2,split1 split2 split3 split4 split5,0.2699,0.2623,0.2517,0.2618,True,0.7610,0.7184,0.7247,0.6988,0.6983,0.7012
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888_v3b/vitb_cls_none,0 1 2,split1 split2 split3 split4 split5,0.2006,0.2093,0.2006,0.2093,True,0.6675,0.6685,0.6705,0.6675,0.6685,0.6705
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888_v3b/vitb_current,0 1 2,split1 split2 split3 split4 split5,0.2674,0.2689,0.2184,0.2327,True,0.6571,0.6595,0.6603,0.6435,0.6474,0.6504
+rebuilt,15,grouping_and_splits/splits_sgkf5,outputs/protocol888_v3b/vitb_final,0 1 2,split1 split2 split3 split4 split5,0.2063,0.2248,0.2196,0.2292,True,0.6468,0.6526,0.6561,0.6475,0.6436,0.6481

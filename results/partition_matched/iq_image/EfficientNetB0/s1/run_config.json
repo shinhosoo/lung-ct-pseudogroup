@@ -1,0 +1,25 @@
+{
+  "model": "EfficientNetB0",
+  "split_dir": "outputs/partition_matched/splits/iq_image_matched/split1",
+  "image_root": "data/The IQ-OTHNCCD lung cancer dataset",
+  "output_dir": "outputs/partition_matched/baselines/iq_image/EfficientNetB0/s1",
+  "weights": "imagenet",
+  "image_size": "224",
+  "lr": "0.0001",
+  "batch_size": "16",
+  "epochs": "30",
+  "patience": "8",
+  "dropout": "0.1",
+  "hidden": "256",
+  "head": "mlp",
+  "trainable": "all",
+  "seed": "1",
+  "best_epoch": 22,
+  "epochs_run": 30,
+  "split_audit": {
+    "group_disjoint": false,
+    "note": "Subsets share 96 pseudo-groups and 0 images"
+  },
+  "seconds": 111.4,
+  "tensorflow": "2.21.0"
+}
